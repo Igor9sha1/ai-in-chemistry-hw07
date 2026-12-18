@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Capsaicin",
+    "smiles": "CCCCCCCCCC(=O)NCC(C)C1=CC=C(C=C1)O",
+    "formula": "C18H27NO3",
+    "reference": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC"
+  },
+  "turns": [
+    {
+      "request_hash": "040eb05921e99dcbd934320d8e4795ec4b020dc22fffe8356cc06d1318d423c3",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C19H30NO2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 363,
+        "completion_tokens": 849,
+        "cost_rub": 0.0332128421
+      },
+      "seconds": 3.747,
+      "at": "2026-12-12T22:31:49+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C19H30NO2"
+  },
+  "stop": "answer"
+}

@@ -1,0 +1,74 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Thymoquinone",
+    "smiles": "CC1=CC(=O)C2=CC(=O)C=CC2=C1",
+    "formula": "C10H12O2",
+    "reference": "CC1=CC(=O)C(=CC1=O)C(C)C"
+  },
+  "turns": [
+    {
+      "request_hash": "e50363fbf28a48934195cbad5cf9334c40a3957ba3294fb1484976779e7e17e9",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-9bf71b5d1028933a",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 443,
+        "completion_tokens": 33,
+        "cost_rub": 0.0046317895
+      },
+      "seconds": 0.819,
+      "at": "2026-12-12T22:32:30+00:00"
+    },
+    {
+      "request_hash": "c974e1221f0558679ccde1d061b4520f45b5d2383eee1dde11f77431e08ee054",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C11H8O2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 101,
+        "cost_rub": 0.0078755789
+      },
+      "seconds": 1.055,
+      "at": "2026-12-12T22:32:32+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C11H8O2",
+        "isomeric": "CC1=CC(=O)C2=CC(=O)C=CC2=C1",
+        "without_stereo": "CC1=CC(=O)C2=CC(=O)C=CC2=C1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C11H8O2"
+  },
+  "stop": "answer"
+}

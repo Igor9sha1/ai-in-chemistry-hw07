@@ -1,0 +1,4 @@
+﻿mode,n,labels,exact,accuracy,joint_accuracy,false_match,calls,mean_calls,median_calls,min_calls,max_calls,rdkit,list_skills,load_skill,llm,prompt_tokens,completion_tokens,rub
+direct,30,21,12,0.7,0.4,4,0,0.0,0.0,0,0,0,0,0,30,10497,23230,0.913156
+tools,30,29,29,0.966667,0.966667,0,48,1.6,2.0,1,2,48,0,0,78,39747,4679,0.477067
+skill,30,29,29,0.966667,0.966667,0,102,3.4,3.0,3,4,42,30,30,132,97564,5142,0.944002

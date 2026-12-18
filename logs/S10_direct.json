@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Linalool",
+    "smiles": "CC(C)C=CC=CC(C)O",
+    "formula": "C10H18O",
+    "reference": "CC(=CCCC(C)(C=C)O)C"
+  },
+  "turns": [
+    {
+      "request_hash": "0123d0fca80924d22f517e8a0ee4a2ad3200e8b99460379a28c33838ba677ba7",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C9H18O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 926,
+        "cost_rub": 0.0357661053
+      },
+      "seconds": 5.278,
+      "at": "2026-12-12T22:32:11+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C9H18O"
+  },
+  "stop": "answer"
+}

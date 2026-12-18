@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Geranial (Citral, E‑isomer)",
+    "smiles": "C/C=C\\C/C=C/C=CC=O",
+    "formula": "C10H16O",
+    "reference": null
+  },
+  "turns": [
+    {
+      "request_hash": "7ea024bf32876da90e210710cac8a244a5c63c960b5d9104fa95299f82b60238",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C9H14O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 336,
+        "completion_tokens": 1111,
+        "cost_rub": 0.0423793684
+      },
+      "seconds": 4.373,
+      "at": "2026-12-12T22:32:42+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C9H14O"
+  },
+  "stop": "answer"
+}

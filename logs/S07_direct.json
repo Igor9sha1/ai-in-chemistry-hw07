@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Vanillin",
+    "smiles": "COc1ccc(C=O)cc1O",
+    "formula": "C8H8O3",
+    "reference": "COC1=C(C=CC(=C1)C=O)O"
+  },
+  "turns": [
+    {
+      "request_hash": "fc1e268e6b81af945b7df26e4e3484dec950eded79db25d58540cf3f14cb434a",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"MATCH\",\n  \"calculated\": \"C8H8O3\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 253,
+        "cost_rub": 0.0117498947
+      },
+      "seconds": 1.115,
+      "at": "2026-12-12T22:31:55+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "MATCH",
+    "calculated": "C8H8O3"
+  },
+  "stop": "answer"
+}

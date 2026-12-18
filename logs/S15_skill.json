@@ -1,0 +1,187 @@
+{
+  "mode": "skill",
+  "input": {
+    "name": "Menthol",
+    "smiles": "CC(C)C1CCC(C)CC1O",
+    "formula": "C10H20O",
+    "reference": "CC1CCC(C(C1)O)C(C)C"
+  },
+  "turns": [
+    {
+      "request_hash": "70449594d4affcb6e5d3368f3d6716b6203d3e60773bd24f7b1f831afff535e4",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "call-ed11fad3-a57d-404e-b16e-2c552a03ac3a",
+            "function": {
+              "name": "list_skills",
+              "arguments": "{}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 32,
+        "cost_rub": 0.0049075789
+      },
+      "seconds": 0.678,
+      "at": "2026-12-12T22:32:27+00:00"
+    },
+    {
+      "request_hash": "d18b71583d970af2ec583b41d48a673b9f8ef2773749703fdcdafa8c34dd5f17",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "call-9232fe1a-5818-4b3d-8cf2-152dd65eecec",
+            "function": {
+              "name": "load_skill",
+              "arguments": "{\"name\":\"audit-smiles\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 545,
+        "completion_tokens": 32,
+        "cost_rub": 0.0053905263
+      },
+      "seconds": 0.728,
+      "at": "2026-12-12T22:32:27+00:00"
+    },
+    {
+      "request_hash": "beaa86c5345dc696e8f0b9c3de1b8000f95214efb36ea884dbb5f0002c2412ee",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "tooluse_rFZGbUk7GbxyQxtA689vIH",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 840,
+        "completion_tokens": 34,
+        "cost_rub": 0.00776
+      },
+      "seconds": 0.785,
+      "at": "2026-12-12T22:32:28+00:00"
+    },
+    {
+      "request_hash": "135638cfad6d87135cf24d2a754425b4f3c67eca872fb29871328b11ba99ddf1",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "tooluse_nIJ406yCoJGfECGZQwi5mW",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"reference\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 925,
+        "completion_tokens": 39,
+        "cost_rub": 0.0086010526
+      },
+      "seconds": 0.836,
+      "at": "2026-12-12T22:32:29+00:00"
+    },
+    {
+      "request_hash": "fcb34cf48ae53b686a8fb6f335dc5f123bc9ac3d42c32d968bc73faa31705d03",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"MATCH\",\n  \"calculated\": \"C10H20O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 1010,
+        "completion_tokens": 25,
+        "cost_rub": 0.0087621053
+      },
+      "seconds": 0.735,
+      "at": "2026-12-12T22:32:30+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "list_skills",
+      "args": {},
+      "result": [
+        {
+          "name": "audit-smiles",
+          "description": "Проверка записи SMILES и заявленной формулы по фиксированной структуре из PubChem."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "name": "load_skill",
+      "args": {
+        "name": "audit-smiles"
+      },
+      "result": {
+        "text": "---\nname: audit-smiles\ndescription: Проверка записи SMILES и заявленной формулы по фиксированной структуре из PubChem.\n---\n\nСначала вызови inspect_smiles для candidate. Используй возвращённую формулу в поле calculated.\nЕсли структура не разбирается, верни INVALID и null. Если формула отличается от заявленной,\nверни FORMULA. В обоих случаях остановись, эталон не понадобится.\n\nЕсли формула совпала и эталон отсутствует, верни UNKNOWN. Иначе вызови inspect_smiles\nдля reference. Сопоставь результаты двух вызовов в следующем порядке.\n\n1. Различаются строки without_stereo → GRAPH.\n2. Они совпадают, но различаются строки isomeric → STEREO. Пропущенная стереохимия тоже считается различием.\n3. Обе пары строк совпадают → MATCH.\n\nСравнивай канонические строки целиком. Разный порядок обхода атомов в исходном SMILES допустим.\nНе исправляй входные данные. Для ответа используй формулу кандидата даже при расхождении с эталоном.\n"
+      }
+    },
+    {
+      "turn": 3,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C10H20O",
+        "isomeric": "CC1CCC(C(C)C)C(O)C1",
+        "without_stereo": "CC1CCC(C(C)C)C(O)C1"
+      }
+    },
+    {
+      "turn": 4,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "reference"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C10H20O",
+        "isomeric": "CC1CCC(C(C)C)C(O)C1",
+        "without_stereo": "CC1CCC(C(C)C)C(O)C1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "MATCH",
+    "calculated": "C10H20O"
+  },
+  "stop": "answer"
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Eugenol",
+    "smiles": "COc1ccc(CC=C)cc1O",
+    "formula": "C10H12O2",
+    "reference": "COC1=C(C=CC(=C1)CC=C)O"
+  },
+  "turns": [
+    {
+      "request_hash": "008141bf4b3c050d3d94a9cb0d3b67d8970048b211e0f24b0cad137825c13a4d",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"MATCH\",\n  \"calculated\": \"C10H12O2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 341,
+        "completion_tokens": 916,
+        "cost_rub": 0.0354393684
+      },
+      "seconds": 7.092,
+      "at": "2026-12-12T22:32:58+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "MATCH",
+    "calculated": "C10H12O2"
+  },
+  "stop": "answer"
+}

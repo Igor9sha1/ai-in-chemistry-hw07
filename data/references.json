@@ -1,0 +1,100 @@
+{
+  "3314": {
+    "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+    "formula": "C10H12O2",
+    "inchikey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3314",
+    "snapshot": "Справочные вещества.json"
+  },
+  "637511": {
+    "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+    "formula": "C9H8O",
+    "inchikey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637511",
+    "snapshot": "Справочные вещества.json"
+  },
+  "638024": {
+    "smiles": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+    "formula": "C17H19NO3",
+    "inchikey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/638024",
+    "snapshot": "Справочные вещества.json"
+  },
+  "1548943": {
+    "smiles": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "formula": "C18H27NO3",
+    "inchikey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1548943",
+    "snapshot": "Справочные вещества.json"
+  },
+  "65036": {
+    "smiles": "C=CCSS(=O)CC=C",
+    "formula": "C6H10OS2",
+    "inchikey": "JDLKFOPOAOFWQN-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/65036",
+    "snapshot": "pubchem"
+  },
+  "6989": {
+    "smiles": "CC1=CC(=C(C=C1)C(C)C)O",
+    "formula": "C10H14O",
+    "inchikey": "MGSRCZKZVOBKFT-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6989",
+    "snapshot": "pubchem"
+  },
+  "1183": {
+    "smiles": "COC1=C(C=CC(=C1)C=O)O",
+    "formula": "C8H8O3",
+    "inchikey": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1183",
+    "snapshot": "pubchem"
+  },
+  "4276": {
+    "smiles": "COC1=CC(=CC2=C1OCO2)CC=C",
+    "formula": "C11H12O3",
+    "inchikey": "BNWJOHGLIBDBOB-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4276",
+    "snapshot": "Справочные вещества.json"
+  },
+  "442793": {
+    "smiles": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+    "formula": "C17H26O4",
+    "inchikey": "NLDDIKRKFXEWBK-AWEZNQCLSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/442793",
+    "snapshot": "pubchem"
+  },
+  "6549": {
+    "smiles": "CC(=CCCC(C)(C=C)O)C",
+    "formula": "C10H18O",
+    "inchikey": "CDOSHBSSFJOMGT-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+    "snapshot": "Справочные вещества.json"
+  },
+  "1254": {
+    "smiles": "CC1CCC(C(C1)O)C(C)C",
+    "formula": "C10H20O",
+    "inchikey": "NOOLISFMXDJSKH-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1254",
+    "snapshot": "pubchem"
+  },
+  "10281": {
+    "smiles": "CC1=CC(=O)C(=CC1=O)C(C)C",
+    "formula": "C10H12O2",
+    "inchikey": "KEQHJBNSCLWCAE-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10281",
+    "snapshot": "pubchem"
+  },
+  "5144": {
+    "smiles": "C=CCC1=CC2=C(C=C1)OCO2",
+    "formula": "C10H10O2",
+    "inchikey": "ZMQAAUBTXCXRIC-UHFFFAOYSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5144",
+    "snapshot": "pubchem"
+  },
+  "637563": {
+    "smiles": "C/C=C/C1=CC=C(C=C1)OC",
+    "formula": "C10H12O",
+    "inchikey": "RUVINXPYWBROJD-ONEGZZNKSA-N",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/compound/637563",
+    "snapshot": "Справочные вещества.json"
+  }
+}

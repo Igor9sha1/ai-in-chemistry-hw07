@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Cinnamaldehyde",
+    "smiles": "O=CC=CC1=CC=CC=C1",
+    "formula": "C9H8O",
+    "reference": "C1=CC=C(C=C1)/C=C/C=O"
+  },
+  "turns": [
+    {
+      "request_hash": "348c610dc22713ef98d9c82386e3face60dd16e0a52a09a2fc3e89c568cc59df",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"STEREO\",\n  \"calculated\": \"C9H8O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 449,
+        "cost_rub": 0.0187646316
+      },
+      "seconds": 1.502,
+      "at": "2026-12-12T22:31:42+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "STEREO",
+    "calculated": "C9H8O"
+  },
+  "stop": "answer"
+}

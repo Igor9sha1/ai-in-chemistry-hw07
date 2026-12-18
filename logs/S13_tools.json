@@ -1,0 +1,74 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Piperine",
+    "smiles": "C=CCc1ccc(cc1)C(=O)N(C)C(=O)C=CC",
+    "formula": "C17H19NO3",
+    "reference": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3"
+  },
+  "turns": [
+    {
+      "request_hash": "7946f901973f111c4967cac01c5e6bcfc14a1c7137e7a2fe55e44b114237b2c2",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "call-5cf132b0-602f-41f0-a086-435a83201c2b",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 458,
+        "completion_tokens": 34,
+        "cost_rub": 0.0047844211
+      },
+      "seconds": 0.606,
+      "at": "2026-12-12T22:32:20+00:00"
+    },
+    {
+      "request_hash": "462ef9fe076b42a2dcc8b25c0ddbc0d0bbe826319adb59ab4c9ea7252eb8a1d8",
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"FORMULA\",\"calculated\":\"C15H17NO2\"}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 60,
+        "cost_rub": 0.006564
+      },
+      "seconds": 0.704,
+      "at": "2026-12-12T22:32:21+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C15H17NO2",
+        "isomeric": "C=CCc1ccc(C(=O)N(C)C(=O)C=CC)cc1",
+        "without_stereo": "C=CCc1ccc(C(=O)N(C)C(=O)C=CC)cc1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C15H17NO2"
+  },
+  "stop": "answer"
+}

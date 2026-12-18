@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Allicin",
+    "smiles": "C=CCSS(=O)C=C",
+    "formula": "C6H10OS2",
+    "reference": "C=CCSS(=O)CC=C"
+  },
+  "turns": [
+    {
+      "request_hash": "7eb3e6db9e96eaf2dc6efe1f29e6f350a26bd7f332fa5b1093b7130d450d5a83",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C5H8OS2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 335,
+        "completion_tokens": 687,
+        "cost_rub": 0.0271968421
+      },
+      "seconds": 3.316,
+      "at": "2026-12-12T22:32:37+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C5H8OS2"
+  },
+  "stop": "answer"
+}

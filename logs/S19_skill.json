@@ -1,0 +1,147 @@
+{
+  "mode": "skill",
+  "input": {
+    "name": "Geranial (Citral, E‑isomer)",
+    "smiles": "C/C=C\\C/C=C/C=CC=O",
+    "formula": "C10H16O",
+    "reference": null
+  },
+  "turns": [
+    {
+      "request_hash": "e7f00f5cbf5d085a53e3d8da1770e5c8986fefbdbcda470907194c0639e72b60",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "call-21d29c97-a303-4ad3-b20b-4f1b0e5bc9c5",
+            "function": {
+              "name": "list_skills",
+              "arguments": "{}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 489,
+        "completion_tokens": 29,
+        "cost_rub": 0.0048469474
+      },
+      "seconds": 0.52,
+      "at": "2026-12-12T22:32:42+00:00"
+    },
+    {
+      "request_hash": "2292cd93e022717acce2870093a180f19df1806196d5b6a865f15de8ba8fafdc",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-90947a810f1d2437",
+            "function": {
+              "name": "load_skill",
+              "arguments": "{\"name\":\"audit-smiles\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 544,
+        "completion_tokens": 32,
+        "cost_rub": 0.0053827368
+      },
+      "seconds": 0.731,
+      "at": "2026-12-12T22:32:43+00:00"
+    },
+    {
+      "request_hash": "df50578bd0c21a43246e7b456a9592344bd5391de077c3898129792f6ff28b74",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-aa7f9e6ddb9cfe06",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 836,
+        "completion_tokens": 34,
+        "cost_rub": 0.0077288421
+      },
+      "seconds": 0.72,
+      "at": "2026-12-12T22:32:44+00:00"
+    },
+    {
+      "request_hash": "b28ac9306b086de1334255c8f7d6dbf734bee1da0e189bd186ad7ea093c37d3b",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C9H12O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 916,
+        "completion_tokens": 67,
+        "cost_rub": 0.0095330526
+      },
+      "seconds": 0.935,
+      "at": "2026-12-12T22:32:45+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "list_skills",
+      "args": {},
+      "result": [
+        {
+          "name": "audit-smiles",
+          "description": "Проверка записи SMILES и заявленной формулы по фиксированной структуре из PubChem."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "name": "load_skill",
+      "args": {
+        "name": "audit-smiles"
+      },
+      "result": {
+        "text": "---\nname: audit-smiles\ndescription: Проверка записи SMILES и заявленной формулы по фиксированной структуре из PubChem.\n---\n\nСначала вызови inspect_smiles для candidate. Используй возвращённую формулу в поле calculated.\nЕсли структура не разбирается, верни INVALID и null. Если формула отличается от заявленной,\nверни FORMULA. В обоих случаях остановись, эталон не понадобится.\n\nЕсли формула совпала и эталон отсутствует, верни UNKNOWN. Иначе вызови inspect_smiles\nдля reference. Сопоставь результаты двух вызовов в следующем порядке.\n\n1. Различаются строки without_stereo → GRAPH.\n2. Они совпадают, но различаются строки isomeric → STEREO. Пропущенная стереохимия тоже считается различием.\n3. Обе пары строк совпадают → MATCH.\n\nСравнивай канонические строки целиком. Разный порядок обхода атомов в исходном SMILES допустим.\nНе исправляй входные данные. Для ответа используй формулу кандидата даже при расхождении с эталоном.\n"
+      }
+    },
+    {
+      "turn": 3,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C9H12O",
+        "isomeric": "C/C=C\\C/C=C/C=CC=O",
+        "without_stereo": "CC=CCC=CC=CC=O"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C9H12O"
+  },
+  "stop": "answer"
+}

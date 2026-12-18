@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Thymol",
+    "smiles": "CC(C)C1=CC=C(O)C=C1",
+    "formula": "C10H14O",
+    "reference": "CC1=CC(=C(C=C1)C(C)C)O"
+  },
+  "turns": [
+    {
+      "request_hash": "51769e034b1a7e1c4c795943dbc937590d1d883fdfbafaa75bae28af46f8cb7c",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"GRAPH\",\n  \"calculated\": \"C9H12O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 344,
+        "completion_tokens": 728,
+        "cost_rub": 0.0287343158
+      },
+      "seconds": 3.375,
+      "at": "2026-12-12T22:31:55+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "GRAPH",
+    "calculated": "C9H12O"
+  },
+  "stop": "answer"
+}

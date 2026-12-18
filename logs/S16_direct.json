@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Thymoquinone",
+    "smiles": "CC1=CC(=O)C2=CC(=O)C=CC2=C1",
+    "formula": "C10H12O2",
+    "reference": "CC1=CC(=O)C(=CC1=O)C(C)C"
+  },
+  "turns": [
+    {
+      "request_hash": "a8d4e84168e1ab3c828582b5a4b40c06b19f9263acde0ffbbfe91e412f493d3f",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C11H8O2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 358,
+        "completion_tokens": 645,
+        "cost_rub": 0.0258728421
+      },
+      "seconds": 3.086,
+      "at": "2026-12-12T22:32:32+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C11H8O2"
+  },
+  "stop": "answer"
+}

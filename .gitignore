@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+.env*
+*.pem
+*.key
+*Ключ*
+*ключ*
+*secret*
+*token*
+Личное/
+new_runs/
+*.zip

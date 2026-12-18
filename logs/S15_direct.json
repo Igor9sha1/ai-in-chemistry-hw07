@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Menthol",
+    "smiles": "CC(C)C1CCC(C)CC1O",
+    "formula": "C10H20O",
+    "reference": "CC1CCC(C(C1)O)C(C)C"
+  },
+  "turns": [
+    {
+      "request_hash": "95c61922c5a179a5ef3149793aef791402d2f7b5fde2989626ec014481343012",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"MATCH\",\n  \"calculated\": \"C10H20O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 341,
+        "completion_tokens": 463,
+        "cost_rub": 0.0192267368
+      },
+      "seconds": 1.811,
+      "at": "2026-12-12T22:32:29+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "MATCH",
+    "calculated": "C10H20O"
+  },
+  "stop": "answer"
+}

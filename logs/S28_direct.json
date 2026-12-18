@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Myristicin",
+    "smiles": "COc1ccc2c(c1)OCO2CC=C",
+    "formula": "C11H12O3",
+    "reference": "COC1=CC(=CC2=C1OCO2)CC=C"
+  },
+  "turns": [
+    {
+      "request_hash": "95fba9b1d97ab6d0abeb82edbc11d36996685fd066572a744818fa5b54fc8e98",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"GRAPH\",\n  \"calculated\": \"C11H12O3\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 346,
+        "completion_tokens": 1308,
+        "cost_rub": 0.0495077895
+      },
+      "seconds": 6.4,
+      "at": "2026-12-12T22:33:23+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "GRAPH",
+    "calculated": "C11H12O3"
+  },
+  "stop": "answer"
+}

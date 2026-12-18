@@ -1,0 +1,74 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Geranial (Citral, E‑isomer)",
+    "smiles": "C/C=C\\C/C=C/C=CC=O",
+    "formula": "C10H16O",
+    "reference": null
+  },
+  "turns": [
+    {
+      "request_hash": "1c5b362f9c3bb0efb9f3305c7d53bed6214f1ed25f11ee6454259a8372e3959c",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-a80dc12ba92a84aa",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\n  \"role\": \"candidate\"\n}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 39,
+        "cost_rub": 0.0046751579
+      },
+      "seconds": 0.746,
+      "at": "2026-12-12T22:32:41+00:00"
+    },
+    {
+      "request_hash": "f3ef72cc7d678b1edae53f1a0635a323ba4b3fd0bbcb3da9d0f714dce83b899f",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C9H12O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 505,
+        "completion_tokens": 64,
+        "cost_rub": 0.0062242105
+      },
+      "seconds": 0.836,
+      "at": "2026-12-12T22:32:42+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C9H12O",
+        "isomeric": "C/C=C\\C/C=C/C=CC=O",
+        "without_stereo": "CC=CCC=CC=CC=O"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C9H12O"
+  },
+  "stop": "answer"
+}

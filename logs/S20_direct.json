@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Safrole",
+    "smiles": "C=CC1=CC=C(OCC)C=C1",
+    "formula": "C10H10O2",
+    "reference": "C=CCC1=CC2=C(C=C1)OCO2"
+  },
+  "turns": [
+    {
+      "request_hash": "b7a3362dedd0ec8b675d547d1b6ea392bd800e9143a16feedadcd670c5167a55",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C10H10O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 342,
+        "completion_tokens": 872,
+        "cost_rub": 0.0338724211
+      },
+      "seconds": 14.137,
+      "at": "2026-12-12T22:32:59+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C10H10O"
+  },
+  "stop": "answer"
+}

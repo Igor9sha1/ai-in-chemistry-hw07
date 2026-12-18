@@ -1,0 +1,114 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Eugenol",
+    "smiles": "C=CCc1c(O)cc(cc1)OC",
+    "formula": "C10H12O2",
+    "reference": "COC1=C(C=CC(=C1)CC=C)O"
+  },
+  "turns": [
+    {
+      "request_hash": "93f506e728ae2e6180e6f61725dd690b2bcf5453edde5370194b62581af1fe1c",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-b6dfbc2c9ec6b884",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 429,
+        "completion_tokens": 37,
+        "cost_rub": 0.0046658947
+      },
+      "seconds": 0.831,
+      "at": "2026-12-12T22:31:37+00:00"
+    },
+    {
+      "request_hash": "8c4ec54d492a13b5db239005a2d8dd71fceb91c9ce6ab8240c794db70efd85ec",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-aa739fedc83452c0",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"reference\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 81,
+        "cost_rub": 0.0068949474
+      },
+      "seconds": 0.803,
+      "at": "2026-12-12T22:31:38+00:00"
+    },
+    {
+      "request_hash": "2d74571ea4909d51d24aa480a2bbe4d82a4b906a262014df8725250a2fdff09d",
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"GRAPH\",\"calculated\":\"C10H12O2\"}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 597,
+        "completion_tokens": 203,
+        "cost_rub": 0.0119155789
+      },
+      "seconds": 1.279,
+      "at": "2026-12-12T22:31:39+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C10H12O2",
+        "isomeric": "C=CCc1ccc(OC)cc1O",
+        "without_stereo": "C=CCc1ccc(OC)cc1O"
+      }
+    },
+    {
+      "turn": 2,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "reference"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C10H12O2",
+        "isomeric": "C=CCc1ccc(O)c(OC)c1",
+        "without_stereo": "C=CCc1ccc(O)c(OC)c1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "GRAPH",
+    "calculated": "C10H12O2"
+  },
+  "stop": "answer"
+}

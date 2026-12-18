@@ -1,0 +1,91 @@
+﻿id,name,mode,gold,formula,label,calculated,label_ok,exact,false_match,stop,evidence,route,route_ok,chem,list,load,extra_reference,missing_reference,calls,rounds,llm,prompt_tokens,completion_tokens,seconds,rub
+S01,Eugenol,direct,GRAPH,C10H12O2,MATCH,C10H12O2,False,False,True,answer,not_applicable,,,0,0,0,,,0,0,1,344,654,4.256,0.0260858947
+S01,Eugenol,tools,GRAPH,C10H12O2,GRAPH,C10H12O2,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1539,321,2.913,0.023476421
+S01,Eugenol,skill,GRAPH,C10H12O2,GRAPH,C10H12O2,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3829,271,3.765,0.039524842
+S02,Cinnamaldehyde,direct,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,346,449,1.502,0.0187646316
+S02,Cinnamaldehyde,tools,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1546,199,3.742,0.0191646317
+S02,Cinnamaldehyde,skill,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3810,169,3.917,0.0357263159
+S03,Piperine,direct,FORMULA,C12H17NO2,FORMULA,C9H12NO2,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,360,529,6.988,0.0217368421
+S03,Piperine,tools,FORMULA,C12H17NO2,FORMULA,C12H17NO2,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1626,143,2.294,0.0177835789
+S03,Piperine,skill,FORMULA,C12H17NO2,FORMULA,C12H17NO2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2889,156,3.115,0.0280869474
+S04,Capsaicin,direct,FORMULA,C19H31NO2,FORMULA,C19H30NO2,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,363,849,3.747,0.0332128421
+S04,Capsaicin,tools,FORMULA,C19H31NO2,FORMULA,C19H31NO2,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,990,94,1.491,0.0110757894
+S04,Capsaicin,skill,FORMULA,C19H31NO2,FORMULA,C19H31NO2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2913,150,2.205,0.0280591579
+S05,Allicin,direct,MATCH,C6H10OS2,GRAPH,C6H10OS2,False,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,340,596,2.416,0.0239789474
+S05,Allicin,tools,MATCH,C6H10OS2,GRAPH,C6H10OS2,False,False,False,answer,missing_observation,candidate,False,1,0,0,False,True,1,1,2,922,259,2.195,0.0164513685
+S05,Allicin,skill,MATCH,C6H10OS2,MATCH,C6H10OS2,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3781,174,4.067,0.0356793684
+S06,Thymol,direct,FORMULA,C9H12O,GRAPH,C9H12O,False,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,344,728,3.375,0.0287343158
+S06,Thymol,tools,FORMULA,C9H12O,FORMULA,C9H12O,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1522,139,2.983,0.0168303158
+S06,Thymol,skill,FORMULA,C9H12O,FORMULA,C9H12O,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2816,148,3.23,0.027232
+S07,Vanillin,direct,GRAPH,C8H8O3,MATCH,C8H8O3,False,False,True,answer,not_applicable,,,0,0,0,,,0,0,1,346,253,1.115,0.0117498947
+S07,Vanillin,tools,GRAPH,C8H8O3,GRAPH,C8H8O3,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1536,339,2.209,0.0240972632
+S07,Vanillin,skill,GRAPH,C8H8O3,GRAPH,C8H8O3,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3813,167,4.22,0.0356781052
+S08,Myristicin,direct,GRAPH,C11H12O3,FORMULA,C11H11O3,False,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,346,1600,9.772,0.0599583158
+S08,Myristicin,tools,GRAPH,C11H12O3,GRAPH,C11H12O3,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1580,343,3.402,0.0245831579
+S08,Myristicin,skill,GRAPH,C11H12O3,GRAPH,C11H12O3,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3937,307,4.704,0.0416545263
+S09,6‑Gingerol,direct,FORMULA,C14H18O3,FORMULA,C15H20O3,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,371,1030,13.437,0.0397530526
+S09,6‑Gingerol,tools,FORMULA,C14H18O3,FORMULA,C14H18O3,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1675,120,2.216,0.0173421052
+S09,6‑Gingerol,skill,FORMULA,C14H18O3,FORMULA,C14H18O3,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2942,152,3.692,0.0283566315
+S10,Linalool,direct,FORMULA,C9H16O,FORMULA,C9H18O,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,337,926,5.278,0.0357661053
+S10,Linalool,tools,FORMULA,C9H16O,FORMULA,C9H16O,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,932,88,1.554,0.0104092632
+S10,Linalool,skill,FORMULA,C9H16O,FORMULA,C9H16O,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2786,146,2.791,0.0269267368
+S11,Cinnamaldehyde,direct,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,342,275,4.022,0.0125061053
+S11,Cinnamaldehyde,tools,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1522,104,2.51,0.0155776843
+S11,Cinnamaldehyde,skill,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3811,167,3.14,0.0356625264
+S12,Eugenol,direct,MATCH,C10H12O2,MATCH,C10H12O2,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,347,572,2.445,0.0231745263
+S12,Eugenol,tools,MATCH,C10H12O2,MATCH,C10H12O2,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1536,128,2.188,0.0165456843
+S12,Eugenol,skill,MATCH,C10H12O2,MATCH,C10H12O2,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3884,179,3.924,0.0366606316
+S13,Piperine,direct,FORMULA,C15H17NO2,FORMULA,C15H17NO2,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,369,1012,6.422,0.0390932632
+S13,Piperine,tools,FORMULA,C15H17NO2,FORMULA,C15H17NO2,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,1025,94,1.31,0.0113484211
+S13,Piperine,skill,FORMULA,C15H17NO2,FORMULA,C15H17NO2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2986,165,3.516,0.0291646316
+S14,Capsaicin,direct,FORMULA,C16H25NO2,FORMULA,C18H27NO2,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,364,780,4.61,0.0307511579
+S14,Capsaicin,tools,FORMULA,C16H25NO2,FORMULA,C16H25NO2,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,997,93,1.743,0.0110945263
+S14,Capsaicin,skill,FORMULA,C16H25NO2,FORMULA,C16H25NO2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2915,157,4.985,0.0283252632
+S15,Menthol,direct,MATCH,C10H20O,MATCH,C10H20O,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,341,463,1.811,0.0192267368
+S15,Menthol,tools,MATCH,C10H20O,MATCH,C10H20O,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1526,125,2.033,0.016360421
+S15,Menthol,skill,MATCH,C10H20O,MATCH,C10H20O,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3803,162,3.762,0.0354212631
+S16,Thymoquinone,direct,FORMULA,C11H8O2,FORMULA,C11H8O2,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,358,645,3.086,0.0258728421
+S16,Thymoquinone,tools,FORMULA,C11H8O2,FORMULA,C11H8O2,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,990,134,1.874,0.0125073684
+S16,Thymoquinone,skill,FORMULA,C11H8O2,FORMULA,C11H8O2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2893,161,3.663,0.0282970526
+S17,Allicin,direct,FORMULA,C5H8OS2,FORMULA,C5H8OS2,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,335,687,3.316,0.0271968421
+S17,Allicin,tools,FORMULA,C5H8OS2,FORMULA,C5H8OS2,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,923,91,2.154,0.0104465263
+S17,Allicin,skill,FORMULA,C5H8OS2,FORMULA,C5H8OS2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2777,161,5.602,0.0273934737
+S18,[6]-Gingerol,direct,FORMULA,C12H16O3,FORMULA,C13H16O3,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,367,1227,5.6,0.0467724211
+S18,[6]-Gingerol,tools,FORMULA,C12H16O3,FORMULA,C12H16O3,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1651,150,2.965,0.0182288421
+S18,[6]-Gingerol,skill,FORMULA,C12H16O3,FORMULA,C12H16O3,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2914,161,3.244,0.0284606316
+S19,"Geranial (Citral, E‑isomer)",direct,FORMULA,C9H12O,FORMULA,C9H14O,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,336,1111,4.373,0.0423793684
+S19,"Geranial (Citral, E‑isomer)",tools,FORMULA,C9H12O,FORMULA,C9H12O,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,926,103,1.582,0.0108993684
+S19,"Geranial (Citral, E‑isomer)",skill,FORMULA,C9H12O,FORMULA,C9H12O,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2785,162,2.906,0.0274915789
+S20,Safrole,direct,FORMULA,C10H12O,FORMULA,C10H10O,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,342,872,14.137,0.0338724211
+S20,Safrole,tools,FORMULA,C10H12O,FORMULA,C10H12O,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,933,96,2.174,0.0107033684
+S20,Safrole,skill,FORMULA,C10H12O,FORMULA,C10H12O,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2808,156,2.875,0.027456
+S21,Cinnamaldehyde,direct,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,342,1050,18.559,0.0402429474
+S21,Cinnamaldehyde,tools,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1518,107,2.516,0.0156538948
+S21,Cinnamaldehyde,skill,STEREO,C9H8O,STEREO,C9H8O,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3798,294,4.157,0.0401065262
+S22,Eugenol,direct,GRAPH,C10H12O2,MATCH,C10H12O2,False,False,True,answer,not_applicable,,,0,0,0,,,0,0,1,341,916,7.092,0.0354393684
+S22,Eugenol,tools,GRAPH,C10H12O2,GRAPH,C10H12O2,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1536,326,2.573,0.023632
+S22,Eugenol,skill,GRAPH,C10H12O2,STEREO,C10H12O2,False,False,False,answer,conflict,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3811,180,4.424,0.0361277894
+S23,Piperine,direct,FORMULA,C15H17NO,FORMULA,C15H17NO,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,365,892,4.676,0.0347673684
+S23,Piperine,tools,FORMULA,C15H17NO,FORMULA,C15H17NO,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1647,131,2.433,0.0175176842
+S23,Piperine,skill,FORMULA,C15H17NO,FORMULA,C15H17NO,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2915,152,2.619,0.0281463158
+S24,Capsaicin,direct,GRAPH,C18H27NO3,GRAPH,C18H27NO3,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,365,604,2.499,0.02446
+S24,Capsaicin,tools,GRAPH,C18H27NO3,GRAPH,C18H27NO3,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1644,148,2.729,0.0181027368
+S24,Capsaicin,skill,GRAPH,C18H27NO3,GRAPH,C18H27NO3,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,4008,169,5.962,0.0372686315
+S25,Vanillin,direct,GRAPH,C8H8O3,MATCH,C8H8O3,False,False,True,answer,not_applicable,,,0,0,0,,,0,0,1,342,93,0.858,0.0059924211
+S25,Vanillin,tools,GRAPH,C8H8O3,GRAPH,C8H8O3,True,True,False,answer,verified,candidate → reference,True,2,0,0,False,False,2,2,3,1527,276,2.931,0.0217724211
+S25,Vanillin,skill,GRAPH,C8H8O3,GRAPH,C8H8O3,True,True,False,answer,verified,list_skills → load_skill → candidate → reference,True,2,1,1,False,False,4,4,5,3817,155,3.434,0.0352797894
+S26,Anethole,direct,FORMULA,C9H10O,FORMULA,C9H10O,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,336,301,1.382,0.0133898947
+S26,Anethole,tools,FORMULA,C9H10O,FORMULA,C9H10O,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,921,91,1.613,0.0104309474
+S26,Anethole,skill,FORMULA,C9H10O,FORMULA,C9H10O,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2780,149,3.325,0.0269873684
+S27,Thymoquinone,direct,FORMULA,C8H10O2,FORMULA,C8H10O2,True,True,False,answer,not_applicable,,,0,0,0,,,0,0,1,354,1070,8.685,0.0410522105
+S27,Thymoquinone,tools,FORMULA,C8H10O2,FORMULA,C8H10O2,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1609,143,2.067,0.0176511579
+S27,Thymoquinone,skill,FORMULA,C8H10O2,FORMULA,C8H10O2,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2869,152,3.366,0.027788
+S28,Myristicin,direct,INVALID,,GRAPH,C11H12O3,False,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,346,1308,6.4,0.0495077895
+S28,Myristicin,tools,INVALID,,INVALID,,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,911,73,1.322,0.0097088421
+S28,Myristicin,skill,INVALID,,INVALID,,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2796,133,3.939,0.0265393684
+S29,Safrole,direct,INVALID,,FORMULA,C11H12O3,False,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,344,936,12.702,0.0361785263
+S29,Safrole,tools,INVALID,,INVALID,,True,True,False,answer,verified,candidate,True,1,0,0,False,False,1,1,2,903,78,2.01,0.0098254736
+S29,Safrole,skill,INVALID,,INVALID,,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2778,126,2.927,0.0261486315
+S30,6‑Gingerol,direct,FORMULA,C14H20O3,FORMULA,C14H22O3,True,False,False,answer,not_applicable,,,0,0,0,,,0,0,1,364,802,5.121,0.0315385263
+S30,6‑Gingerol,tools,FORMULA,C14H20O3,FORMULA,C14H20O3,True,True,False,answer,verified,candidate → reference,False,2,0,0,True,False,2,2,3,1634,143,2.89,0.0178458947
+S30,6‑Gingerol,skill,FORMULA,C14H20O3,FORMULA,C14H20O3,True,True,False,answer,verified,list_skills → load_skill → candidate,True,1,1,1,False,False,3,3,4,2900,161,2.963,0.0283515789

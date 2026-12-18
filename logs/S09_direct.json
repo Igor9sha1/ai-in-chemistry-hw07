@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "6‑Gingerol",
+    "smiles": "CC(C)CC1=CC(=C(C=C1)O)C(=O)CC(=O)C",
+    "formula": "C17H26O4",
+    "reference": "CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O"
+  },
+  "turns": [
+    {
+      "request_hash": "496cea992ecd987699bc33156060a64a11aff591e08d69ef369d71159fd67773",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C15H20O3\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 371,
+        "completion_tokens": 1030,
+        "cost_rub": 0.0397530526
+      },
+      "seconds": 13.437,
+      "at": "2026-12-12T22:32:16+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C15H20O3"
+  },
+  "stop": "answer"
+}

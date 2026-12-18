@@ -1,0 +1,74 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Safrole",
+    "smiles": "C=CC1=CC=C(OCC)C=C1",
+    "formula": "C10H10O2",
+    "reference": "C=CCC1=CC2=C(C=C1)OCO2"
+  },
+  "turns": [
+    {
+      "request_hash": "9c2cf26d78d1b26e8f31bdc7841f15648452d0422cc8df281fbe9e02c2700b8a",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-9d0a2bec420768ac",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 427,
+        "completion_tokens": 37,
+        "cost_rub": 0.0046503158
+      },
+      "seconds": 1.181,
+      "at": "2026-12-12T22:32:44+00:00"
+    },
+    {
+      "request_hash": "49518e21785a97a93b5d6703c3ddfe692c7873c55f09298c5a225b198f4af4eb",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C10H12O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 59,
+        "cost_rub": 0.0060530526
+      },
+      "seconds": 0.993,
+      "at": "2026-12-12T22:32:45+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C10H12O",
+        "isomeric": "C=Cc1ccc(OCC)cc1",
+        "without_stereo": "C=Cc1ccc(OCC)cc1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C10H12O"
+  },
+  "stop": "answer"
+}

@@ -1,0 +1,114 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Cinnamaldehyde",
+    "smiles": "O=CC=CC1=CC=CC=C1",
+    "formula": "C9H8O",
+    "reference": "C1=CC=C(C=C1)/C=C/C=O"
+  },
+  "turns": [
+    {
+      "request_hash": "45f286b6ece61a04a497487ef4e1982c02a26434e8180fd8cb771b58662211a1",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-a3781caad6376803",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 427,
+        "completion_tokens": 37,
+        "cost_rub": 0.0046503158
+      },
+      "seconds": 0.758,
+      "at": "2026-12-12T22:32:50+00:00"
+    },
+    {
+      "request_hash": "a9c2e2efae7d1b3184f9e7fb7166d7ccf0a0469705e7e49c2b579c1e91e7ade5",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-976d2d4e58d3955a",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"reference\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 43,
+        "cost_rub": 0.0054804211
+      },
+      "seconds": 0.785,
+      "at": "2026-12-12T22:32:50+00:00"
+    },
+    {
+      "request_hash": "f6abe1c48f321d70da93cea2af44d453e0829dad7d91c3a7bf7740bf4abcf38c",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"STEREO\",\n  \"calculated\": \"C9H8O\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 585,
+        "completion_tokens": 27,
+        "cost_rub": 0.0055231579
+      },
+      "seconds": 0.973,
+      "at": "2026-12-12T22:32:51+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C9H8O",
+        "isomeric": "O=CC=Cc1ccccc1",
+        "without_stereo": "O=CC=Cc1ccccc1"
+      }
+    },
+    {
+      "turn": 2,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "reference"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C9H8O",
+        "isomeric": "O=C/C=C/c1ccccc1",
+        "without_stereo": "O=CC=Cc1ccccc1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "STEREO",
+    "calculated": "C9H8O"
+  },
+  "stop": "answer"
+}

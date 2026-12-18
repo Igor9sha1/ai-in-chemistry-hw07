@@ -1,0 +1,33 @@
+{
+  "mode": "direct",
+  "input": {
+    "name": "Piperine",
+    "smiles": "C=CCc1ccc(cc1)C(=O)N(C)C(=O)C=CC",
+    "formula": "C17H19NO3",
+    "reference": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3"
+  },
+  "turns": [
+    {
+      "request_hash": "ac586ba9c0ab79751b605f0682d474038bf1e47c78a33d48b1846c37e1bbf7f5",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"label\": \"FORMULA\",\n  \"calculated\": \"C15H17NO2\"\n}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 369,
+        "completion_tokens": 1012,
+        "cost_rub": 0.0390932632
+      },
+      "seconds": 6.422,
+      "at": "2026-12-12T22:32:26+00:00"
+    }
+  ],
+  "events": [],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C15H17NO2"
+  },
+  "stop": "answer"
+}

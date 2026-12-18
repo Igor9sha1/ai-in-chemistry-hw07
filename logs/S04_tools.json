@@ -1,0 +1,74 @@
+{
+  "mode": "tools",
+  "input": {
+    "name": "Capsaicin",
+    "smiles": "CCCCCCCCCC(=O)NCC(C)C1=CC=C(C=C1)O",
+    "formula": "C18H27NO3",
+    "reference": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC"
+  },
+  "turns": [
+    {
+      "request_hash": "9bd7e944b7f6cd2ff653e25bfacecbe12913c35e373dbbcb0f8e9879afa0d4b0",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-b04db5028e4126a7",
+            "function": {
+              "name": "inspect_smiles",
+              "arguments": "{\"role\":\"candidate\"}"
+            }
+          }
+        ]
+      },
+      "finish": "tool_calls",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 37,
+        "cost_rub": 0.0048138947
+      },
+      "seconds": 0.685,
+      "at": "2026-12-12T22:31:47+00:00"
+    },
+    {
+      "request_hash": "0292d185ec651d8b827bcc7dbd86789cc9e570815fc998329a4052b9bab40181",
+      "message": {
+        "role": "assistant",
+        "content": "{\"label\":\"FORMULA\",\"calculated\":\"C19H31NO2\"}"
+      },
+      "finish": "stop",
+      "model": "openai/gpt-oss-120b",
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 57,
+        "cost_rub": 0.0062618947
+      },
+      "seconds": 0.806,
+      "at": "2026-12-12T22:31:47+00:00"
+    }
+  ],
+  "events": [
+    {
+      "turn": 1,
+      "name": "inspect_smiles",
+      "args": {
+        "role": "candidate"
+      },
+      "result": {
+        "available": true,
+        "valid": true,
+        "formula": "C19H31NO2",
+        "isomeric": "CCCCCCCCCC(=O)NCC(C)c1ccc(O)cc1",
+        "without_stereo": "CCCCCCCCCC(=O)NCC(C)c1ccc(O)cc1"
+      }
+    }
+  ],
+  "answer": {
+    "label": "FORMULA",
+    "calculated": "C19H31NO2"
+  },
+  "stop": "answer"
+}

@@ -1,0 +1,6 @@
+rdkit==2025.9.6
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+ipykernel==7.3.0
+requests==2.34.2

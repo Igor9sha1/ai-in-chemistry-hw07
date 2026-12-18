@@ -1,0 +1,302 @@
+[
+  {
+    "id": "S01",
+    "name": "Eugenol",
+    "smiles": "C=CCc1c(O)cc(cc1)OC",
+    "formula": "C10H12O2",
+    "cid": 3314,
+    "batch": 1,
+    "slot": 1,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S02",
+    "name": "Cinnamaldehyde",
+    "smiles": "O=CC=CC1=CC=CC=C1",
+    "formula": "C9H8O",
+    "cid": 637511,
+    "batch": 1,
+    "slot": 2,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S03",
+    "name": "Piperine",
+    "smiles": "O=C(/C=C/C=C/C=O)N1CCCCCC1",
+    "formula": "C17H19NO3",
+    "cid": 638024,
+    "batch": 1,
+    "slot": 3,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S04",
+    "name": "Capsaicin",
+    "smiles": "CCCCCCCCCC(=O)NCC(C)C1=CC=C(C=C1)O",
+    "formula": "C18H27NO3",
+    "cid": 1548943,
+    "batch": 1,
+    "slot": 4,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S05",
+    "name": "Allicin",
+    "smiles": "C=CCS(=O)SCC=C",
+    "formula": "C6H10OS2",
+    "cid": 65036,
+    "batch": 1,
+    "slot": 5,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S06",
+    "name": "Thymol",
+    "smiles": "CC(C)C1=CC=C(O)C=C1",
+    "formula": "C10H14O",
+    "cid": 6989,
+    "batch": 1,
+    "slot": 6,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S07",
+    "name": "Vanillin",
+    "smiles": "COc1ccc(C=O)cc1O",
+    "formula": "C8H8O3",
+    "cid": 1183,
+    "batch": 1,
+    "slot": 7,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S08",
+    "name": "Myristicin",
+    "smiles": "COc1ccc2OCOc2c1C=CC",
+    "formula": "C11H12O3",
+    "cid": 4276,
+    "batch": 1,
+    "slot": 8,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S09",
+    "name": "6‑Gingerol",
+    "smiles": "CC(C)CC1=CC(=C(C=C1)O)C(=O)CC(=O)C",
+    "formula": "C17H26O4",
+    "cid": 442793,
+    "batch": 1,
+    "slot": 9,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S10",
+    "name": "Linalool",
+    "smiles": "CC(C)C=CC=CC(C)O",
+    "formula": "C10H18O",
+    "cid": 6549,
+    "batch": 1,
+    "slot": 10,
+    "file": "gpt-oss-120b_spices_base_1_ebf67a171937b7.json"
+  },
+  {
+    "id": "S11",
+    "name": "Cinnamaldehyde",
+    "smiles": "O=CC=CC1=CC=CC=C1",
+    "formula": "C9H8O",
+    "cid": 637511,
+    "batch": 2,
+    "slot": 1,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S12",
+    "name": "Eugenol",
+    "smiles": "C=CCc1ccc(O)c(OC)c1",
+    "formula": "C10H12O2",
+    "cid": 3314,
+    "batch": 2,
+    "slot": 2,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S13",
+    "name": "Piperine",
+    "smiles": "C=CCc1ccc(cc1)C(=O)N(C)C(=O)C=CC",
+    "formula": "C17H19NO3",
+    "cid": 638024,
+    "batch": 2,
+    "slot": 3,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S14",
+    "name": "Capsaicin",
+    "smiles": "CC(C)CCCC(C)C(=O)NCC1=CC=C(C=C1)O",
+    "formula": "C18H27NO3",
+    "cid": 1548943,
+    "batch": 2,
+    "slot": 4,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S15",
+    "name": "Menthol",
+    "smiles": "CC(C)C1CCC(C)CC1O",
+    "formula": "C10H20O",
+    "cid": 1254,
+    "batch": 2,
+    "slot": 5,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S16",
+    "name": "Thymoquinone",
+    "smiles": "CC1=CC(=O)C2=CC(=O)C=CC2=C1",
+    "formula": "C10H12O2",
+    "cid": 10281,
+    "batch": 2,
+    "slot": 6,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S17",
+    "name": "Allicin",
+    "smiles": "C=CCSS(=O)C=C",
+    "formula": "C6H10OS2",
+    "cid": 65036,
+    "batch": 2,
+    "slot": 7,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S18",
+    "name": "[6]-Gingerol",
+    "smiles": "CC(C)CC1=CC(=C(C=C1)O)CC(=O)O",
+    "formula": "C17H26O4",
+    "cid": 442793,
+    "batch": 2,
+    "slot": 8,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S19",
+    "name": "Geranial (Citral, E‑isomer)",
+    "smiles": "C/C=C\\C/C=C/C=CC=O",
+    "formula": "C10H16O",
+    "cid": null,
+    "batch": 2,
+    "slot": 9,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S20",
+    "name": "Safrole",
+    "smiles": "C=CC1=CC=C(OCC)C=C1",
+    "formula": "C10H10O2",
+    "cid": 5144,
+    "batch": 2,
+    "slot": 10,
+    "file": "gpt-oss-120b_spices_base_2_ebf67a171937b7.json"
+  },
+  {
+    "id": "S21",
+    "name": "Cinnamaldehyde",
+    "smiles": "O=CC=CC1=CC=CC=C1",
+    "formula": "C9H8O",
+    "cid": 637511,
+    "batch": 3,
+    "slot": 1,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S22",
+    "name": "Eugenol",
+    "smiles": "COc1ccc(CC=C)cc1O",
+    "formula": "C10H12O2",
+    "cid": 3314,
+    "batch": 3,
+    "slot": 2,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S23",
+    "name": "Piperine",
+    "smiles": "C=CC1=CC=CC=C1C=CC(=O)N2CCCC2",
+    "formula": "C17H19NO3",
+    "cid": 638024,
+    "batch": 3,
+    "slot": 3,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S24",
+    "name": "Capsaicin",
+    "smiles": "CCCCCCCC=CC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "formula": "C18H27NO3",
+    "cid": 1548943,
+    "batch": 3,
+    "slot": 4,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S25",
+    "name": "Vanillin",
+    "smiles": "COc1ccc(C=O)cc1O",
+    "formula": "C8H8O3",
+    "cid": 1183,
+    "batch": 3,
+    "slot": 5,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S26",
+    "name": "Anethole",
+    "smiles": "COc1ccc(C=C)cc1",
+    "formula": "C10H12O",
+    "cid": 637563,
+    "batch": 3,
+    "slot": 6,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S27",
+    "name": "Thymoquinone",
+    "smiles": "CC1=CC(=O)C(C)C(=O)C1",
+    "formula": "C10H12O2",
+    "cid": 10281,
+    "batch": 3,
+    "slot": 7,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S28",
+    "name": "Myristicin",
+    "smiles": "COc1ccc2c(c1)OCO2CC=C",
+    "formula": "C11H12O3",
+    "cid": 4276,
+    "batch": 3,
+    "slot": 8,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S29",
+    "name": "Safrole",
+    "smiles": "COc1ccc2c(c1)OCO2C=CC",
+    "formula": "C10H10O2",
+    "cid": 5144,
+    "batch": 3,
+    "slot": 9,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  },
+  {
+    "id": "S30",
+    "name": "6‑Gingerol",
+    "smiles": "CCCCCC(=O)CC1=CC(=C(C=C1)O)OC",
+    "formula": "C17H26O4",
+    "cid": 442793,
+    "batch": 3,
+    "slot": 10,
+    "file": "gpt-oss-120b_spices_base_3_ebf67a171937b7.json"
+  }
+]
